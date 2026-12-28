@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"><defs>
+<linearGradient id="goutfits-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141f45"/><stop offset="1" stop-color="#0d0b09"/></linearGradient>
+<radialGradient id="goutfits-halo" cx="0.5" cy="0.45" r="0.55"><stop offset="0" stop-color="#4a6fd8" stop-opacity="0.55"/><stop offset="1" stop-color="#4a6fd8" stop-opacity="0"/></radialGradient>
+<linearGradient id="goutfits-rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbe3a4"/><stop offset="0.45" stop-color="#c8913d"/><stop offset="1" stop-color="#6e4718"/></linearGradient>
+<linearGradient id="goutfits-g" x1="0.2" y1="0" x2="0.8" y2="1"><stop offset="0" stop-color="#a9c4ff"/><stop offset="0.55" stop-color="#4a6fd8"/><stop offset="1" stop-color="#141f45"/></linearGradient>
+<linearGradient id="goutfits-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff1c4"/><stop offset="0.5" stop-color="#e4b45c"/><stop offset="1" stop-color="#8a5a1c"/></linearGradient>
+<linearGradient id="goutfits-goldS" gradientUnits="userSpaceOnUse" x1="0" y1="10" x2="0" y2="54"><stop offset="0" stop-color="#fff1c4"/><stop offset="0.5" stop-color="#e4b45c"/><stop offset="1" stop-color="#a06a22"/></linearGradient>
+<linearGradient id="goutfits-paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6e7c6"/><stop offset="1" stop-color="#c9a873"/></linearGradient>
+<linearGradient id="goutfits-shine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.22"/><stop offset="0.5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="goutfits-sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="1.6" stdDeviation="1.2" flood-color="#000" flood-opacity="0.7"/></filter>
+<filter id="goutfits-glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2"/></filter>
+</defs>
+<rect x="1.5" y="1.5" width="61" height="61" rx="14" fill="url(#goutfits-bg)"/>
+<rect x="1.5" y="1.5" width="61" height="61" rx="14" fill="url(#goutfits-halo)"/>
+<rect x="1.5" y="1.5" width="61" height="61" rx="14" fill="url(#goutfits-shine)"/>
+<g filter="url(#goutfits-sh)"><path d="M33 9 Q44 8 47 17 Q42 13 36 14 Z" fill="#ff6a5a" stroke="#4a0e0e" stroke-width="0.8"/>
+<path d="M19 33 Q19 15 32 14 Q45 15 45 33 L45 44 Q45 49 40 50 L24 50 Q19 49 19 44 Z" fill="url(#goutfits-g)" stroke="#fbe3a4" stroke-width="1.3"/>
+<path d="M32 14 V50" stroke="url(#goutfits-goldS)" stroke-width="2.2"/>
+<path d="M22.5 31 H41.5 V35 H35 V46 H29 V35 H22.5 Z" fill="#0b0a08" stroke="url(#goutfits-goldS)" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M19 40 H23 M41 40 H45" stroke="url(#goutfits-goldS)" stroke-width="2"/>
+<path d="M23 24 Q25 18.5 30 17" stroke="#fff" stroke-opacity="0.55" stroke-width="1" fill="none" stroke-linecap="round"/>
+<path d="M44 55 L44 49 Q44 43 50 43 Q56 43 56 49 L56 55" fill="none" stroke="#0b0a08" stroke-width="5" stroke-linecap="round"/>
+<path d="M44 55 L44 49 Q44 43 50 43 Q56 43 56 49 L56 55" fill="none" stroke="url(#goutfits-goldS)" stroke-width="3" stroke-linecap="round"/></g>
+<rect x="1.5" y="1.5" width="61" height="61" rx="14" fill="none" stroke="url(#goutfits-rim)" stroke-width="2.2"/>
+<rect x="4.2" y="4.2" width="55.6" height="55.6" rx="11.5" fill="none" stroke="#000" stroke-opacity="0.55" stroke-width="1"/>
+<path d="M14 3.6 H50" stroke="#fff6dc" stroke-opacity="0.5" stroke-width="1" stroke-linecap="round"/>
+</svg>

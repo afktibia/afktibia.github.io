@@ -1,0 +1,9114 @@
+{
+  "formatVersion": 1,
+  "dataVersion": 83,
+  "width": 2048,
+  "height": 1792,
+  "items": [
+    {
+      "id": 101,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1312, 1280]]
+        }
+      ]
+    },
+    {
+      "id": 231,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 4, "y": 4, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1344, 1280],
+            [1376, 1280],
+            [1408, 1280],
+            [1440, 1280],
+            [1472, 1280],
+            [1504, 1280],
+            [1536, 1280],
+            [1568, 1280],
+            [1600, 1280],
+            [1632, 1280],
+            [1664, 1280],
+            [1696, 1280],
+            [1728, 1280],
+            [1760, 1280],
+            [1792, 1280],
+            [1824, 1280]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 351,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 4, "y": 4, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1856, 1280],
+            [1888, 1280],
+            [1920, 1280],
+            [1952, 1280],
+            [1984, 1280],
+            [2016, 1280],
+            [0, 1344],
+            [32, 1344],
+            [64, 1344],
+            [96, 1344],
+            [128, 1344],
+            [160, 1344],
+            [0, 1344],
+            [2016, 1280],
+            [1856, 1280],
+            [1888, 1280]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 352,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 4, "y": 4, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [192, 1344],
+            [224, 1344],
+            [256, 1344],
+            [288, 1344],
+            [320, 1344],
+            [352, 1344],
+            [192, 1344],
+            [352, 1344],
+            [384, 1344],
+            [416, 1344],
+            [448, 1344],
+            [480, 1344],
+            [320, 1344],
+            [512, 1344],
+            [352, 1344],
+            [384, 1344]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 353,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 4, "y": 4, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [544, 1344],
+            [576, 1344],
+            [608, 1344],
+            [640, 1344],
+            [672, 1344],
+            [704, 1344],
+            [736, 1344],
+            [768, 1344],
+            [800, 1344],
+            [608, 1344],
+            [576, 1344],
+            [832, 1344],
+            [864, 1344],
+            [544, 1344],
+            [896, 1344],
+            [768, 1344]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 356,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 4, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [928, 1344],
+            [960, 1344],
+            [992, 1344],
+            [1024, 1344]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 357,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1056, 1344]]
+        }
+      ]
+    },
+    {
+      "id": 358,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 4, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1088, 1344],
+            [1120, 1344],
+            [1152, 1344],
+            [1184, 1344]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 359,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1216, 1344]]
+        }
+      ]
+    },
+    {
+      "id": 360,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1248, 1344]]
+        }
+      ]
+    },
+    {
+      "id": 361,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1280, 1344]]
+        }
+      ]
+    },
+    {
+      "id": 362,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1312, 1344]]
+        }
+      ]
+    },
+    {
+      "id": 363,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1344, 1344]]
+        }
+      ]
+    },
+    {
+      "id": 364,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1376, 1344]]
+        }
+      ]
+    },
+    {
+      "id": 365,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1408, 1344]]
+        }
+      ]
+    },
+    {
+      "id": 366,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1440, 1344]]
+        }
+      ]
+    },
+    {
+      "id": 367,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1472, 1344]]
+        }
+      ]
+    },
+    {
+      "id": 386,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1504, 1344]]
+        }
+      ]
+    },
+    {
+      "id": 410,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 4, "y": 2, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1536, 1344],
+            [1568, 1344],
+            [1600, 1344],
+            [1632, 1344],
+            [1664, 1344],
+            [1696, 1344],
+            [1728, 1344],
+            [1760, 1344]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 469,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [null]
+        }
+      ]
+    },
+    {
+      "id": 603,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 2, "y": 2, "z": 2 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1792, 1344],
+            [1824, 1344],
+            [1856, 1344],
+            [1888, 1344],
+            [1920, 1344],
+            [1952, 1344],
+            [1984, 1344],
+            [2016, 1344]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 867,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[0, 0]]
+        }
+      ]
+    },
+    {
+      "id": 959,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[0, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 960,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[32, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 961,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[64, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 962,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[96, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 963,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[128, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 964,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[160, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 965,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[192, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 966,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[224, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 967,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[256, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 968,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 2, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [64, 0],
+            [128, 0]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 969,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 2, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [192, 0],
+            [256, 0]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 979,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[288, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 980,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[320, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 981,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[352, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 983,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[384, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 984,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[416, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 985,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[448, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 986,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[480, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 987,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[512, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 988,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[544, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 989,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[576, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 990,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[608, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 991,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[640, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 1006,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[320, 0]]
+        }
+      ]
+    },
+    {
+      "id": 1026,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 3, "z": 3 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [384, 0],
+            [448, 0],
+            [512, 0],
+            [448, 0],
+            [512, 0],
+            [384, 0],
+            [512, 0],
+            [384, 0],
+            [448, 0]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1027,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 3, "y": 1, "z": 3 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [576, 0],
+            [640, 0],
+            [704, 0],
+            [640, 0],
+            [704, 0],
+            [576, 0],
+            [704, 0],
+            [576, 0],
+            [640, 0]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1032,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[768, 0]]
+        }
+      ]
+    },
+    {
+      "id": 1033,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[832, 0]]
+        }
+      ]
+    },
+    {
+      "id": 1034,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[896, 0]]
+        }
+      ]
+    },
+    {
+      "id": 1049,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 2, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [960, 0],
+            [1024, 0]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1051,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 2, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1088, 0],
+            [1152, 0]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1081,
+      "groups": [
+        {
+          "width": 32,
+          "height": 64,
+          "patterns": { "x": 1, "y": 4, "z": 2 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [512, 1280],
+            [544, 1280],
+            [576, 1280],
+            [608, 1280],
+            [608, 1280],
+            [576, 1280],
+            [544, 1280],
+            [512, 1280]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1082,
+      "groups": [
+        {
+          "width": 64,
+          "height": 32,
+          "patterns": { "x": 4, "y": 1, "z": 2 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [736, 1280],
+            [800, 1280],
+            [864, 1280],
+            [928, 1280],
+            [928, 1280],
+            [864, 1280],
+            [800, 1280],
+            [736, 1280]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1085,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1216, 0]]
+        }
+      ]
+    },
+    {
+      "id": 1090,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1280, 0]]
+        }
+      ]
+    },
+    {
+      "id": 1091,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 2, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [672, 1376],
+            [704, 1376]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1092,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 2, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [736, 1376],
+            [768, 1376]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1093,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 2, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [800, 1376],
+            [832, 1376]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1094,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 2, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [864, 1376],
+            [896, 1376]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1095,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[928, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 1096,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[960, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 1097,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[992, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 1098,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1024, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 1128,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 4, "y": 4, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1344, 0],
+            [1408, 0],
+            [1472, 0],
+            [1536, 0],
+            [1600, 0],
+            [1664, 0],
+            [1344, 0],
+            [1728, 0],
+            [1344, 0],
+            [1792, 0],
+            [1728, 0],
+            [1600, 0],
+            [1856, 0],
+            [1344, 0],
+            [1408, 0],
+            [1344, 0]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1270,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1920, 0]]
+        }
+      ]
+    },
+    {
+      "id": 1271,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1984, 0]]
+        }
+      ]
+    },
+    {
+      "id": 1272,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[0, 64]]
+        }
+      ]
+    },
+    {
+      "id": 1273,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1984, 0]]
+        }
+      ]
+    },
+    {
+      "id": 1276,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[64, 64]]
+        }
+      ]
+    },
+    {
+      "id": 1278,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[64, 64]]
+        }
+      ]
+    },
+    {
+      "id": 1703,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 2, "y": 2, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1056, 1376],
+            [1088, 1376],
+            [1120, 1376],
+            [1152, 1376]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1704,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 2, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1184, 1376],
+            [1216, 1376]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1705,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 2, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1248, 1376],
+            [1280, 1376]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1706,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 2, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1312, 1376],
+            [1344, 1376]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1707,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 2, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1376, 1376],
+            [1408, 1376]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1708,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1440, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 1709,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1472, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 1710,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1504, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 1711,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1536, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 1712,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1568, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 1713,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1600, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 1714,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1632, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 1715,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1664, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 1729,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 2, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1696, 1376],
+            [1728, 1376]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1730,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 2, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1760, 1376],
+            [1792, 1376]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1731,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 2, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1824, 1376],
+            [1856, 1376]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1732,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 2, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1888, 1376],
+            [1920, 1376]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1733,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1952, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 1772,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1984, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 1777,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[2016, 1376]]
+        }
+      ]
+    },
+    {
+      "id": 1787,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[0, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 1788,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[32, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 1789,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[64, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 1790,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[96, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 1791,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[128, 64]]
+        }
+      ]
+    },
+    {
+      "id": 1852,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[128, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 1854,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[160, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 1855,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[192, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 1856,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[224, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 1857,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[256, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 1858,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[288, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 1865,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[320, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 1866,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[352, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 1867,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[384, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 1947,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[192, 64]]
+        }
+      ]
+    },
+    {
+      "id": 1952,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[256, 64]]
+        }
+      ]
+    },
+    {
+      "id": 1953,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[320, 64]]
+        }
+      ]
+    },
+    {
+      "id": 2187,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [null]
+        }
+      ]
+    },
+    {
+      "id": 2727,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[416, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 2731,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[448, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 3294,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[480, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 3501,
+      "displacement": { "x": 8, "y": 8 },
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[512, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 3637,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[384, 64]]
+        }
+      ]
+    },
+    {
+      "id": 3638,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[448, 64]]
+        }
+      ]
+    },
+    {
+      "id": 3639,
+      "displacement": { "x": 8, "y": 8 },
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[512, 64]]
+        }
+      ]
+    },
+    {
+      "id": 3640,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[576, 64]]
+        }
+      ]
+    },
+    {
+      "id": 3641,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[640, 64]]
+        }
+      ]
+    },
+    {
+      "id": 3642,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[544, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 3643,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[576, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 3644,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[608, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 3648,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[704, 64]]
+        }
+      ]
+    },
+    {
+      "id": 3649,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[768, 64]]
+        }
+      ]
+    },
+    {
+      "id": 3650,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[640, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 3697,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[672, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 3698,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[704, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 3993,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[736, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 4286,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[832, 64]]
+        }
+      ]
+    },
+    {
+      "id": 4411,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[768, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 4412,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[800, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 4413,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[832, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 4414,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[864, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 4415,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 2, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [896, 64],
+            [960, 64]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4416,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 2, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1024, 64],
+            [1088, 64]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4417,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 2, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1152, 64],
+            [1216, 64]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4418,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 2, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1280, 64],
+            [1344, 64]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4419,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1408, 64]]
+        }
+      ]
+    },
+    {
+      "id": 4420,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1472, 64]]
+        }
+      ]
+    },
+    {
+      "id": 4421,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1536, 64]]
+        }
+      ]
+    },
+    {
+      "id": 4422,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1600, 64]]
+        }
+      ]
+    },
+    {
+      "id": 4423,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1664, 64]]
+        }
+      ]
+    },
+    {
+      "id": 4424,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1728, 64]]
+        }
+      ]
+    },
+    {
+      "id": 4425,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1792, 64]]
+        }
+      ]
+    },
+    {
+      "id": 4426,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1856, 64]]
+        }
+      ]
+    },
+    {
+      "id": 4427,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 4, "y": 4, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1920, 64],
+            [1984, 64],
+            [1920, 64],
+            [0, 128],
+            [64, 128],
+            [1920, 64],
+            [0, 128],
+            [1920, 64],
+            [0, 128],
+            [128, 128],
+            [1984, 64],
+            [128, 128],
+            [128, 128],
+            [1920, 64],
+            [0, 128],
+            [64, 128]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4429,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[192, 128]]
+        }
+      ]
+    },
+    {
+      "id": 4430,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[256, 128]]
+        }
+      ]
+    },
+    {
+      "id": 4431,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[320, 128]]
+        }
+      ]
+    },
+    {
+      "id": 4432,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[384, 128]]
+        }
+      ]
+    },
+    {
+      "id": 4457,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 4, "z": 2 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [448, 128],
+            [512, 128],
+            [576, 128],
+            [640, 128],
+            [640, 128],
+            [576, 128],
+            [512, 128],
+            [448, 128]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4458,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 4, "y": 1, "z": 2 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [704, 128],
+            [768, 128],
+            [832, 128],
+            [896, 128],
+            [896, 128],
+            [832, 128],
+            [768, 128],
+            [704, 128]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4459,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[960, 128]]
+        }
+      ]
+    },
+    {
+      "id": 4460,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 4, "y": 1, "z": 2 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1024, 128],
+            [1088, 128],
+            [1152, 128],
+            [1216, 128],
+            [1280, 128],
+            [1344, 128],
+            [1408, 128],
+            [1472, 128]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4461,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 4, "z": 2 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1536, 128],
+            [1600, 128],
+            [1664, 128],
+            [1728, 128],
+            [1792, 128],
+            [1856, 128],
+            [1920, 128],
+            [1984, 128]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4462,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 2, "y": 1, "z": 2 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [0, 192],
+            [64, 192],
+            [64, 192],
+            [0, 192]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4463,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 2, "y": 1, "z": 2 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [128, 192],
+            [192, 192],
+            [192, 192],
+            [128, 192]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4464,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 2, "y": 1, "z": 2 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [256, 192],
+            [320, 192],
+            [320, 192],
+            [256, 192]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4465,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 2, "y": 1, "z": 2 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [384, 192],
+            [448, 192],
+            [448, 192],
+            [384, 192]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4466,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[512, 192]]
+        }
+      ]
+    },
+    {
+      "id": 4467,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[576, 192]]
+        }
+      ]
+    },
+    {
+      "id": 4468,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[640, 192]]
+        }
+      ]
+    },
+    {
+      "id": 4515,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 2, "y": 2, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [896, 1408],
+            [928, 1408],
+            [960, 1408],
+            [992, 1408]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4516,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1024, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 4517,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1056, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 4518,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1088, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 4519,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1120, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 4521,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1152, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 4522,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1184, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 4523,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1216, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 4524,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1248, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 4525,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1280, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 4526,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1312, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 4527,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1344, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 4528,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1376, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 4529,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1408, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 4531,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 2, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1440, 1408],
+            [1472, 1408]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4532,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 2, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1504, 1408],
+            [1536, 1408]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4533,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 2, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1568, 1408],
+            [1600, 1408]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4534,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 2, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1632, 1408],
+            [1664, 1408]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4535,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 2, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1696, 1408],
+            [1728, 1408]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4536,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 2, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1760, 1408],
+            [1792, 1408]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4538,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 2, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1824, 1408],
+            [1824, 1408]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4539,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1856, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 4540,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1888, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 4542,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1920, 1408]]
+        }
+      ]
+    },
+    {
+      "id": 4597,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [1952, 1408],
+            [1984, 1408],
+            [2016, 1408],
+            [0, 1440],
+            [32, 1440],
+            [64, 1440],
+            [96, 1440],
+            [128, 1440],
+            [160, 1440],
+            [192, 1440],
+            [224, 1440],
+            [256, 1440],
+            [288, 1440],
+            [320, 1440]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4598,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [352, 1440],
+            [384, 1440],
+            [416, 1440],
+            [448, 1440],
+            [480, 1440],
+            [512, 1440],
+            [544, 1440],
+            [576, 1440],
+            [608, 1440],
+            [640, 1440],
+            [672, 1440],
+            [704, 1440],
+            [736, 1440],
+            [768, 1440]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4599,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 4, "y": 2, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [800, 1440],
+            [800, 1440],
+            [800, 1440],
+            [800, 1440],
+            [800, 1440],
+            [800, 1440],
+            [800, 1440],
+            [800, 1440],
+            [832, 1440],
+            [832, 1440],
+            [832, 1440],
+            [832, 1440],
+            [832, 1440],
+            [832, 1440],
+            [832, 1440],
+            [832, 1440],
+            [864, 1440],
+            [896, 1440],
+            [864, 1440],
+            [896, 1440],
+            [896, 1440],
+            [864, 1440],
+            [896, 1440],
+            [864, 1440],
+            [928, 1440],
+            [960, 1440],
+            [928, 1440],
+            [960, 1440],
+            [960, 1440],
+            [928, 1440],
+            [960, 1440],
+            [928, 1440],
+            [992, 1440],
+            [1024, 1440],
+            [992, 1440],
+            [1024, 1440],
+            [1024, 1440],
+            [992, 1440],
+            [1024, 1440],
+            [992, 1440],
+            [1056, 1440],
+            [1088, 1440],
+            [1056, 1440],
+            [1088, 1440],
+            [1088, 1440],
+            [1056, 1440],
+            [1088, 1440],
+            [1056, 1440],
+            [1120, 1440],
+            [1152, 1440],
+            [1120, 1440],
+            [1152, 1440],
+            [1152, 1440],
+            [1120, 1440],
+            [1152, 1440],
+            [1120, 1440],
+            [1184, 1440],
+            [1216, 1440],
+            [1184, 1440],
+            [1216, 1440],
+            [1216, 1440],
+            [1184, 1440],
+            [1216, 1440],
+            [1184, 1440],
+            [1248, 1440],
+            [1280, 1440],
+            [1248, 1440],
+            [1280, 1440],
+            [1280, 1440],
+            [1248, 1440],
+            [1280, 1440],
+            [1248, 1440],
+            [1312, 1440],
+            [1344, 1440],
+            [1312, 1440],
+            [1344, 1440],
+            [1344, 1440],
+            [1312, 1440],
+            [1344, 1440],
+            [1312, 1440],
+            [1376, 1440],
+            [1408, 1440],
+            [1376, 1440],
+            [1408, 1440],
+            [1408, 1440],
+            [1376, 1440],
+            [1408, 1440],
+            [1376, 1440],
+            [960, 1440],
+            [1440, 1440],
+            [960, 1440],
+            [1440, 1440],
+            [1440, 1440],
+            [960, 1440],
+            [1440, 1440],
+            [960, 1440],
+            [896, 1440],
+            [896, 1440],
+            [896, 1440],
+            [896, 1440],
+            [896, 1440],
+            [896, 1440],
+            [896, 1440],
+            [896, 1440],
+            [832, 1440],
+            [832, 1440],
+            [832, 1440],
+            [832, 1440],
+            [832, 1440],
+            [832, 1440],
+            [832, 1440],
+            [832, 1440]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4600,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 4, "y": 2, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [1472, 1440],
+            [1504, 1440],
+            [800, 1440],
+            [1504, 1440],
+            [1504, 1440],
+            [800, 1440],
+            [1504, 1440],
+            [800, 1440],
+            [832, 1440],
+            [1536, 1440],
+            [832, 1440],
+            [1536, 1440],
+            [1536, 1440],
+            [832, 1440],
+            [1536, 1440],
+            [832, 1440],
+            [896, 1440],
+            [1568, 1440],
+            [864, 1440],
+            [1568, 1440],
+            [1568, 1440],
+            [864, 1440],
+            [1568, 1440],
+            [864, 1440],
+            [960, 1440],
+            [1600, 1440],
+            [928, 1440],
+            [1600, 1440],
+            [1600, 1440],
+            [928, 1440],
+            [1600, 1440],
+            [928, 1440],
+            [1376, 1440],
+            [1632, 1440],
+            [992, 1440],
+            [1632, 1440],
+            [1632, 1440],
+            [992, 1440],
+            [1632, 1440],
+            [992, 1440],
+            [1312, 1440],
+            [1664, 1440],
+            [1056, 1440],
+            [1664, 1440],
+            [1664, 1440],
+            [1056, 1440],
+            [1664, 1440],
+            [1056, 1440],
+            [1248, 1440],
+            [1248, 1440],
+            [1120, 1440],
+            [1248, 1440],
+            [1248, 1440],
+            [1120, 1440],
+            [1248, 1440],
+            [1120, 1440],
+            [1184, 1440],
+            [1184, 1440],
+            [1184, 1440],
+            [1184, 1440],
+            [1184, 1440],
+            [1184, 1440],
+            [1184, 1440],
+            [1184, 1440],
+            [1248, 1440],
+            [1248, 1440],
+            [1248, 1440],
+            [1248, 1440],
+            [1248, 1440],
+            [1248, 1440],
+            [1248, 1440],
+            [1248, 1440],
+            [1312, 1440],
+            [1696, 1440],
+            [1312, 1440],
+            [1696, 1440],
+            [1696, 1440],
+            [1312, 1440],
+            [1696, 1440],
+            [1312, 1440],
+            [1728, 1440],
+            [1760, 1440],
+            [1376, 1440],
+            [1760, 1440],
+            [1760, 1440],
+            [1376, 1440],
+            [1760, 1440],
+            [1376, 1440],
+            [1792, 1440],
+            [1824, 1440],
+            [960, 1440],
+            [1824, 1440],
+            [1824, 1440],
+            [960, 1440],
+            [1824, 1440],
+            [960, 1440],
+            [1856, 1440],
+            [1888, 1440],
+            [896, 1440],
+            [1888, 1440],
+            [1888, 1440],
+            [896, 1440],
+            [1888, 1440],
+            [896, 1440],
+            [1920, 1440],
+            [1952, 1440],
+            [832, 1440],
+            [1952, 1440],
+            [1952, 1440],
+            [832, 1440],
+            [1952, 1440],
+            [832, 1440]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4601,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 4, "y": 2, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [800, 1440],
+            [1984, 1440],
+            [800, 1440],
+            [1984, 1440],
+            [1984, 1440],
+            [800, 1440],
+            [1984, 1440],
+            [800, 1440],
+            [2016, 1440],
+            [0, 1472],
+            [2016, 1440],
+            [0, 1472],
+            [0, 1472],
+            [2016, 1440],
+            [0, 1472],
+            [2016, 1440],
+            [32, 1472],
+            [64, 1472],
+            [32, 1472],
+            [64, 1472],
+            [64, 1472],
+            [32, 1472],
+            [64, 1472],
+            [32, 1472],
+            [96, 1472],
+            [960, 1440],
+            [96, 1472],
+            [960, 1440],
+            [960, 1440],
+            [96, 1472],
+            [960, 1440],
+            [96, 1472],
+            [128, 1472],
+            [1376, 1440],
+            [128, 1472],
+            [1376, 1440],
+            [1376, 1440],
+            [128, 1472],
+            [1376, 1440],
+            [128, 1472],
+            [160, 1472],
+            [1312, 1440],
+            [160, 1472],
+            [1312, 1440],
+            [1312, 1440],
+            [160, 1472],
+            [1312, 1440],
+            [160, 1472],
+            [1248, 1440],
+            [1248, 1440],
+            [1248, 1440],
+            [1248, 1440],
+            [1248, 1440],
+            [1248, 1440],
+            [1248, 1440],
+            [1248, 1440],
+            [1184, 1440],
+            [1184, 1440],
+            [1184, 1440],
+            [1184, 1440],
+            [1184, 1440],
+            [1184, 1440],
+            [1184, 1440],
+            [1184, 1440],
+            [1248, 1440],
+            [1248, 1440],
+            [1248, 1440],
+            [1248, 1440],
+            [1248, 1440],
+            [1248, 1440],
+            [1248, 1440],
+            [1248, 1440],
+            [192, 1472],
+            [1312, 1440],
+            [192, 1472],
+            [1312, 1440],
+            [1312, 1440],
+            [192, 1472],
+            [1312, 1440],
+            [192, 1472],
+            [224, 1472],
+            [1376, 1440],
+            [224, 1472],
+            [1376, 1440],
+            [1376, 1440],
+            [224, 1472],
+            [1376, 1440],
+            [224, 1472],
+            [256, 1472],
+            [288, 1472],
+            [256, 1472],
+            [288, 1472],
+            [288, 1472],
+            [256, 1472],
+            [288, 1472],
+            [256, 1472],
+            [320, 1472],
+            [352, 1472],
+            [320, 1472],
+            [352, 1472],
+            [352, 1472],
+            [320, 1472],
+            [352, 1472],
+            [320, 1472],
+            [832, 1440],
+            [384, 1472],
+            [832, 1440],
+            [384, 1472],
+            [384, 1472],
+            [832, 1440],
+            [384, 1472],
+            [832, 1440]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4602,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 4, "y": 2, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [800, 1440],
+            [352, 1440],
+            [800, 1440],
+            [352, 1440],
+            [800, 1440],
+            [352, 1440],
+            [800, 1440],
+            [352, 1440],
+            [832, 1440],
+            [384, 1440],
+            [832, 1440],
+            [384, 1440],
+            [832, 1440],
+            [384, 1440],
+            [832, 1440],
+            [384, 1440],
+            [896, 1440],
+            [416, 1440],
+            [896, 1440],
+            [416, 1440],
+            [896, 1440],
+            [416, 1440],
+            [896, 1440],
+            [416, 1440],
+            [960, 1440],
+            [448, 1440],
+            [960, 1440],
+            [448, 1440],
+            [960, 1440],
+            [448, 1440],
+            [960, 1440],
+            [448, 1440],
+            [1376, 1440],
+            [480, 1440],
+            [1376, 1440],
+            [480, 1440],
+            [1376, 1440],
+            [480, 1440],
+            [1376, 1440],
+            [480, 1440],
+            [1312, 1440],
+            [512, 1440],
+            [1312, 1440],
+            [512, 1440],
+            [1312, 1440],
+            [512, 1440],
+            [1312, 1440],
+            [512, 1440],
+            [416, 1472],
+            [544, 1440],
+            [416, 1472],
+            [544, 1440],
+            [416, 1472],
+            [544, 1440],
+            [416, 1472],
+            [544, 1440],
+            [448, 1472],
+            [576, 1440],
+            [448, 1472],
+            [576, 1440],
+            [448, 1472],
+            [576, 1440],
+            [448, 1472],
+            [576, 1440],
+            [480, 1472],
+            [608, 1440],
+            [480, 1472],
+            [608, 1440],
+            [480, 1472],
+            [608, 1440],
+            [480, 1472],
+            [608, 1440],
+            [512, 1472],
+            [640, 1440],
+            [512, 1472],
+            [640, 1440],
+            [512, 1472],
+            [640, 1440],
+            [512, 1472],
+            [640, 1440],
+            [544, 1472],
+            [672, 1440],
+            [544, 1472],
+            [672, 1440],
+            [544, 1472],
+            [672, 1440],
+            [544, 1472],
+            [672, 1440],
+            [576, 1472],
+            [704, 1440],
+            [576, 1472],
+            [704, 1440],
+            [576, 1472],
+            [704, 1440],
+            [576, 1472],
+            [704, 1440],
+            [896, 1440],
+            [736, 1440],
+            [896, 1440],
+            [736, 1440],
+            [896, 1440],
+            [736, 1440],
+            [896, 1440],
+            [736, 1440],
+            [832, 1440],
+            [768, 1440],
+            [832, 1440],
+            [768, 1440],
+            [832, 1440],
+            [768, 1440],
+            [832, 1440],
+            [768, 1440]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4609,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [1952, 1408],
+            [1984, 1408],
+            [2016, 1408],
+            [0, 1440],
+            [32, 1440],
+            [64, 1440],
+            [96, 1440],
+            [128, 1440],
+            [160, 1440],
+            [192, 1440],
+            [224, 1440],
+            [256, 1440],
+            [288, 1440],
+            [320, 1440]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4610,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [352, 1440],
+            [384, 1440],
+            [416, 1440],
+            [448, 1440],
+            [480, 1440],
+            [512, 1440],
+            [544, 1440],
+            [576, 1440],
+            [608, 1440],
+            [640, 1440],
+            [672, 1440],
+            [704, 1440],
+            [736, 1440],
+            [768, 1440]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4611,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [800, 1440],
+            [832, 1440],
+            [864, 1440],
+            [928, 1440],
+            [992, 1440],
+            [1056, 1440],
+            [1120, 1440],
+            [1184, 1440],
+            [1248, 1440],
+            [1312, 1440],
+            [1376, 1440],
+            [960, 1440],
+            [896, 1440],
+            [832, 1440]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4612,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [1472, 1440],
+            [832, 1440],
+            [896, 1440],
+            [960, 1440],
+            [1376, 1440],
+            [1312, 1440],
+            [1248, 1440],
+            [1184, 1440],
+            [1248, 1440],
+            [1312, 1440],
+            [1728, 1440],
+            [1792, 1440],
+            [1856, 1440],
+            [1920, 1440]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4613,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [800, 1440],
+            [2016, 1440],
+            [32, 1472],
+            [96, 1472],
+            [128, 1472],
+            [160, 1472],
+            [1248, 1440],
+            [1184, 1440],
+            [1248, 1440],
+            [192, 1472],
+            [224, 1472],
+            [256, 1472],
+            [320, 1472],
+            [832, 1440]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4614,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [800, 1440],
+            [832, 1440],
+            [896, 1440],
+            [960, 1440],
+            [1376, 1440],
+            [1312, 1440],
+            [416, 1472],
+            [448, 1472],
+            [480, 1472],
+            [512, 1472],
+            [544, 1472],
+            [576, 1472],
+            [896, 1440],
+            [832, 1440]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4621,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [608, 1472],
+            [640, 1472],
+            [672, 1472],
+            [704, 1472],
+            [736, 1472],
+            [768, 1472],
+            [800, 1472],
+            [832, 1472],
+            [864, 1472],
+            [896, 1472],
+            [928, 1472],
+            [960, 1472],
+            [992, 1472],
+            [1024, 1472]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4622,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [1056, 1472],
+            [1088, 1472],
+            [1120, 1472],
+            [1152, 1472],
+            [1184, 1472],
+            [1216, 1472],
+            [1248, 1472],
+            [1280, 1472],
+            [1312, 1472],
+            [1344, 1472],
+            [1376, 1472],
+            [1408, 1472],
+            [1440, 1472],
+            [1472, 1472]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4623,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [1504, 1472],
+            [1536, 1472],
+            [1568, 1472],
+            [1600, 1472],
+            [1632, 1472],
+            [1664, 1472],
+            [1696, 1472],
+            [1728, 1472],
+            [1760, 1472],
+            [1792, 1472],
+            [1824, 1472],
+            [1856, 1472],
+            [1888, 1472],
+            [1920, 1472]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4624,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [1952, 1472],
+            [1984, 1472],
+            [2016, 1472],
+            [0, 1504],
+            [32, 1504],
+            [64, 1504],
+            [96, 1504],
+            [128, 1504],
+            [160, 1504],
+            [192, 1504],
+            [224, 1504],
+            [256, 1504],
+            [288, 1504],
+            [320, 1504]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4625,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [352, 1504],
+            [384, 1504],
+            [416, 1504],
+            [448, 1504],
+            [480, 1504],
+            [512, 1504],
+            [544, 1504],
+            [576, 1504],
+            [608, 1504],
+            [640, 1504],
+            [672, 1504],
+            [704, 1504],
+            [736, 1504],
+            [768, 1504]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4626,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [800, 1504],
+            [832, 1504],
+            [864, 1504],
+            [896, 1504],
+            [928, 1504],
+            [960, 1504],
+            [992, 1504],
+            [1024, 1504],
+            [1056, 1504],
+            [1088, 1504],
+            [1120, 1504],
+            [1152, 1504],
+            [1184, 1504],
+            [1216, 1504]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4627,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [1248, 1504],
+            [1280, 1504],
+            [1312, 1504],
+            [1344, 1504],
+            [1376, 1504],
+            [1408, 1504],
+            [1440, 1504],
+            [1472, 1504],
+            [1504, 1504],
+            [1536, 1504],
+            [1568, 1504],
+            [1600, 1504],
+            [1632, 1504],
+            [1664, 1504]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4628,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [1696, 1504],
+            [1728, 1504],
+            [1760, 1504],
+            [1792, 1504],
+            [1824, 1504],
+            [1856, 1504],
+            [1888, 1504],
+            [1920, 1504],
+            [1952, 1504],
+            [1984, 1504],
+            [2016, 1504],
+            [0, 1536],
+            [32, 1536],
+            [64, 1536]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4630,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [96, 1536],
+            [128, 1536],
+            [160, 1536],
+            [192, 1536],
+            [224, 1536],
+            [256, 1536],
+            [288, 1536],
+            [320, 1536],
+            [352, 1536],
+            [384, 1536],
+            [416, 1536],
+            [448, 1536],
+            [480, 1536],
+            [512, 1536]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4631,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [544, 1536],
+            [576, 1536],
+            [608, 1536],
+            [640, 1536],
+            [672, 1536],
+            [704, 1536],
+            [736, 1536],
+            [768, 1536],
+            [800, 1536],
+            [832, 1536],
+            [864, 1536],
+            [896, 1536],
+            [928, 1536],
+            [960, 1536]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4632,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [992, 1536],
+            [1024, 1536],
+            [1056, 1536],
+            [1088, 1536],
+            [1120, 1536],
+            [1152, 1536],
+            [1184, 1536],
+            [1216, 1536],
+            [1248, 1536],
+            [1280, 1536],
+            [1312, 1536],
+            [1344, 1536],
+            [1376, 1536],
+            [1408, 1536]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4633,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 3, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [1440, 1536],
+            [1472, 1536],
+            [1504, 1536],
+            [1536, 1536],
+            [1568, 1536],
+            [1600, 1536],
+            [1632, 1536],
+            [1664, 1536],
+            [1696, 1536],
+            [1728, 1536],
+            [1760, 1536],
+            [1792, 1536],
+            [1824, 1536],
+            [1856, 1536],
+            [1888, 1536],
+            [1920, 1536],
+            [1952, 1536],
+            [1984, 1536],
+            [2016, 1536],
+            [0, 1568],
+            [32, 1568],
+            [64, 1568],
+            [96, 1568],
+            [128, 1568],
+            [160, 1568],
+            [192, 1568],
+            [224, 1568],
+            [256, 1568],
+            [288, 1568],
+            [320, 1568],
+            [352, 1568],
+            [384, 1568],
+            [416, 1568],
+            [448, 1568],
+            [480, 1568],
+            [512, 1568],
+            [544, 1568],
+            [576, 1568],
+            [608, 1568],
+            [640, 1568],
+            [672, 1568],
+            [704, 1568]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4634,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 3, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [736, 1568],
+            [768, 1568],
+            [800, 1568],
+            [832, 1568],
+            [864, 1568],
+            [896, 1568],
+            [928, 1568],
+            [960, 1568],
+            [992, 1568],
+            [1024, 1568],
+            [1056, 1568],
+            [1088, 1568],
+            [1120, 1568],
+            [1152, 1568],
+            [1184, 1568],
+            [1216, 1568],
+            [1248, 1568],
+            [1280, 1568],
+            [1312, 1568],
+            [1344, 1568],
+            [1376, 1568],
+            [1408, 1568],
+            [1440, 1568],
+            [1472, 1568],
+            [1504, 1568],
+            [1536, 1568],
+            [1568, 1568],
+            [1600, 1568],
+            [1632, 1568],
+            [1664, 1568],
+            [1696, 1568],
+            [1728, 1568],
+            [1760, 1568],
+            [1792, 1568],
+            [1824, 1568],
+            [1856, 1568],
+            [1888, 1568],
+            [1920, 1568],
+            [1952, 1568],
+            [1984, 1568],
+            [2016, 1568],
+            [0, 1600]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4635,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 3, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [32, 1600],
+            [64, 1600],
+            [96, 1600],
+            [128, 1600],
+            [160, 1600],
+            [192, 1600],
+            [224, 1600],
+            [256, 1600],
+            [288, 1600],
+            [320, 1600],
+            [352, 1600],
+            [384, 1600],
+            [416, 1600],
+            [448, 1600],
+            [480, 1600],
+            [512, 1600],
+            [544, 1600],
+            [576, 1600],
+            [608, 1600],
+            [640, 1600],
+            [672, 1600],
+            [704, 1600],
+            [736, 1600],
+            [768, 1600],
+            [800, 1600],
+            [832, 1600],
+            [864, 1600],
+            [896, 1600],
+            [928, 1600],
+            [960, 1600],
+            [992, 1600],
+            [1024, 1600],
+            [1056, 1600],
+            [1088, 1600],
+            [1120, 1600],
+            [1152, 1600],
+            [1184, 1600],
+            [1216, 1600],
+            [1248, 1600],
+            [1280, 1600],
+            [1312, 1600],
+            [1344, 1600]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4636,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 3, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [1376, 1600],
+            [1408, 1600],
+            [1440, 1600],
+            [1472, 1600],
+            [1504, 1600],
+            [1536, 1600],
+            [1568, 1600],
+            [1600, 1600],
+            [1632, 1600],
+            [1664, 1600],
+            [1696, 1600],
+            [1728, 1600],
+            [1760, 1600],
+            [1792, 1600],
+            [1824, 1600],
+            [1856, 1600],
+            [1888, 1600],
+            [1920, 1600],
+            [1952, 1600],
+            [1984, 1600],
+            [2016, 1600],
+            [0, 1632],
+            [32, 1632],
+            [64, 1632],
+            [96, 1632],
+            [128, 1632],
+            [160, 1632],
+            [192, 1632],
+            [224, 1632],
+            [256, 1632],
+            [288, 1632],
+            [320, 1632],
+            [352, 1632],
+            [384, 1632],
+            [416, 1632],
+            [448, 1632],
+            [480, 1632],
+            [512, 1632],
+            [544, 1632],
+            [576, 1632],
+            [608, 1632],
+            [640, 1632]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4637,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [672, 1632],
+            [704, 1632],
+            [736, 1632],
+            [768, 1632],
+            [800, 1632],
+            [832, 1632],
+            [864, 1632],
+            [896, 1632],
+            [928, 1632],
+            [960, 1632],
+            [992, 1632],
+            [1024, 1632],
+            [1056, 1632],
+            [1088, 1632]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4638,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [1120, 1632],
+            [1152, 1632],
+            [1184, 1632],
+            [1216, 1632],
+            [1248, 1632],
+            [1280, 1632],
+            [1312, 1632],
+            [1344, 1632],
+            [1376, 1632],
+            [1408, 1632],
+            [1440, 1632],
+            [1472, 1632],
+            [1504, 1632],
+            [1536, 1632]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4640,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [1568, 1632],
+            [1600, 1632],
+            [1632, 1632],
+            [1664, 1632],
+            [1696, 1632],
+            [1728, 1632],
+            [1760, 1632],
+            [1792, 1632],
+            [1824, 1632],
+            [1856, 1632],
+            [1888, 1632],
+            [1920, 1632],
+            [1952, 1632],
+            [1984, 1632]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4641,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [2016, 1632],
+            [0, 1664],
+            [32, 1664],
+            [64, 1664],
+            [96, 1664],
+            [128, 1664],
+            [160, 1664],
+            [192, 1664],
+            [224, 1664],
+            [256, 1664],
+            [288, 1664],
+            [320, 1664],
+            [352, 1664],
+            [384, 1664]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4642,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [416, 1664],
+            [448, 1664],
+            [480, 1664],
+            [512, 1664],
+            [544, 1664],
+            [576, 1664],
+            [608, 1664],
+            [640, 1664],
+            [672, 1664],
+            [704, 1664],
+            [736, 1664],
+            [768, 1664],
+            [800, 1664],
+            [832, 1664]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4644,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [864, 1664],
+            [896, 1664],
+            [928, 1664],
+            [960, 1664],
+            [992, 1664],
+            [1024, 1664],
+            [1056, 1664],
+            [1088, 1664],
+            [1120, 1664],
+            [1152, 1664],
+            [1184, 1664],
+            [1216, 1664],
+            [1248, 1664],
+            [1280, 1664]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4652,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 14,
+          "animation": {
+            "durations": [
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200],
+              [200, 200]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [1312, 1664],
+            [1344, 1664],
+            [1376, 1664],
+            [1408, 1664],
+            [1440, 1664],
+            [1472, 1664],
+            [1504, 1664],
+            [1536, 1664],
+            [1568, 1664],
+            [1600, 1664],
+            [1632, 1664],
+            [1664, 1664],
+            [1696, 1664],
+            [1728, 1664]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4653,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 10,
+          "animation": {
+            "durations": [
+              [500, 1500],
+              [100, 100],
+              [100, 100],
+              [100, 100],
+              [100, 100],
+              [100, 100],
+              [100, 100],
+              [100, 100],
+              [100, 100],
+              [100, 100]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            null,
+            [1760, 1664],
+            [1792, 1664],
+            [1824, 1664],
+            [1856, 1664],
+            [1888, 1664],
+            [1920, 1664],
+            [1952, 1664],
+            [1984, 1664],
+            [2016, 1664]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4747,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 2, "z": 2 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [704, 192],
+            [768, 192],
+            [768, 192],
+            [704, 192]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4748,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 2, "y": 1, "z": 2 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [832, 192],
+            [896, 192],
+            [896, 192],
+            [832, 192]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4762,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 2, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [0, 1696],
+            [32, 1696]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4763,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[64, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 4764,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[96, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 4765,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[128, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 4767,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[160, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 4768,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[192, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 4769,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[224, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 4771,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[256, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 4772,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[288, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 4785,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[320, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 4786,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[352, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 4787,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[384, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 4788,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[416, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 4790,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[448, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 4791,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[480, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 4794,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[512, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 4795,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[544, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 5104,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 4,
+          "animation": {
+            "durations": [
+              [100, 100],
+              [100, 100],
+              [200, 200],
+              [100, 100]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [960, 192],
+            [1024, 192],
+            [1088, 192],
+            [1024, 192]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5293,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1152, 192]]
+        }
+      ]
+    },
+    {
+      "id": 5679,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[576, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 5680,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[608, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 5681,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[640, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 5682,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[672, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 5711,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[704, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 5712,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[736, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 5713,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[768, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 5714,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[800, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 5715,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[832, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 5716,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[864, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 5717,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[896, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 5718,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[928, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 5719,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[960, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 5720,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[992, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 5721,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1024, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 5722,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1056, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 5723,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1088, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 5724,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1120, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 5725,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1152, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 5726,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1184, 1696]]
+        }
+      ]
+    },
+    {
+      "id": 5750,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 2, "y": 2, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1216, 192],
+            [1280, 192],
+            [1280, 192],
+            [1216, 192]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5815,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 4, "y": 3, "z": 1 },
+          "layers": 1,
+          "phases": 2,
+          "animation": {
+            "durations": [
+              [500, 500],
+              [500, 500]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [1216, 1696],
+            [1248, 1696],
+            [1280, 1696],
+            [1312, 1696],
+            [1312, 1696],
+            [1216, 1696],
+            [1248, 1696],
+            [1280, 1696],
+            [1280, 1696],
+            [1312, 1696],
+            [1216, 1696],
+            [1248, 1696],
+            [1344, 1696],
+            [1376, 1696],
+            [1408, 1696],
+            [1440, 1696],
+            [1440, 1696],
+            [1344, 1696],
+            [1376, 1696],
+            [1408, 1696],
+            [1408, 1696],
+            [1440, 1696],
+            [1344, 1696],
+            [1376, 1696]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6215,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 2, "y": 2, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1472, 1696],
+            [1504, 1696],
+            [1536, 1696],
+            [1568, 1696]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6217,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 2, "y": 2, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1600, 1696],
+            [1632, 1696],
+            [1664, 1696],
+            [1696, 1696]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6218,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 2, "y": 2, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1728, 1696],
+            [1760, 1696],
+            [1760, 1696],
+            [1728, 1696]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6280,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 3, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1344, 192],
+            [1408, 192],
+            [1472, 192]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6281,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 3, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1536, 192],
+            [1600, 192],
+            [1664, 192]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6282,
+      "groups": [
+        {
+          "width": 64,
+          "height": 32,
+          "patterns": { "x": 2, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [992, 1280],
+            [1056, 1280]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6283,
+      "groups": [
+        {
+          "width": 32,
+          "height": 64,
+          "patterns": { "x": 1, "y": 2, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [640, 1280],
+            [672, 1280]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6475,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 2, "y": 2, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1792, 1696],
+            [1824, 1696],
+            [1856, 1696],
+            [1888, 1696]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6476,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 2, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1920, 1696],
+            [1952, 1696]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6477,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 2, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1984, 1696],
+            [2016, 1696]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6478,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 2, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [0, 1728],
+            [32, 1728]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6479,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 2, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [64, 1728],
+            [96, 1728]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6480,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[128, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 6481,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[160, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 6482,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[192, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 6483,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[224, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 6484,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[256, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 6485,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[288, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 6486,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[320, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 6487,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[352, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 7062,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[384, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 7063,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[416, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 7064,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[448, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 7065,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[480, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 7066,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[512, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 7079,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[544, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 7080,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[576, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 7081,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[608, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 7082,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[640, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 7083,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[672, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 7084,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[704, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 7085,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[736, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 7086,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[768, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 7087,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[800, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 7088,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[832, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 7089,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[864, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 7090,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[896, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 7541,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1728, 192]]
+        }
+      ]
+    },
+    {
+      "id": 7542,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1792, 192]]
+        }
+      ]
+    },
+    {
+      "id": 7543,
+      "groups": [
+        {
+          "width": 32,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[704, 1280]]
+        }
+      ]
+    },
+    {
+      "id": 7544,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1856, 192]]
+        }
+      ]
+    },
+    {
+      "id": 7545,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1920, 192]]
+        }
+      ]
+    },
+    {
+      "id": 7546,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1984, 192]]
+        }
+      ]
+    },
+    {
+      "id": 7547,
+      "groups": [
+        {
+          "width": 64,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1120, 1280]]
+        }
+      ]
+    },
+    {
+      "id": 7548,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[0, 256]]
+        }
+      ]
+    },
+    {
+      "id": 7549,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[64, 256]]
+        }
+      ]
+    },
+    {
+      "id": 7558,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[928, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 7559,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[960, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 7560,
+      "groups": [
+        {
+          "width": 64,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1184, 1280]]
+        }
+      ]
+    },
+    {
+      "id": 7561,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[992, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 7562,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1024, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 7568,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1056, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 7570,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[128, 256]]
+        }
+      ]
+    },
+    {
+      "id": 7571,
+      "groups": [
+        {
+          "width": 64,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1248, 1280]]
+        }
+      ]
+    },
+    {
+      "id": 7577,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1088, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 7586,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 2, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [192, 256],
+            [256, 256]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7587,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 2, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [320, 256],
+            [384, 256]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7732,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1120, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 7734,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1152, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 8649,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1184, 1728]]
+        }
+      ]
+    },
+    {
+      "id": 9246,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 4, "y": 4, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [448, 256],
+            [512, 256],
+            [448, 256],
+            [576, 256],
+            [640, 256],
+            [448, 256],
+            [576, 256],
+            [448, 256],
+            [576, 256],
+            [704, 256],
+            [512, 256],
+            [704, 256],
+            [704, 256],
+            [448, 256],
+            [576, 256],
+            [640, 256]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 16866,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 4, "y": 4, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [768, 256],
+            [832, 256],
+            [896, 256],
+            [960, 256],
+            [832, 256],
+            [960, 256],
+            [896, 256],
+            [768, 256],
+            [960, 256],
+            [896, 256],
+            [832, 256],
+            [768, 256],
+            [896, 256],
+            [768, 256],
+            [960, 256],
+            [832, 256]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 19776,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1024, 256]]
+        }
+      ]
+    },
+    {
+      "id": 19780,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1088, 256]]
+        }
+      ]
+    },
+    {
+      "id": 19799,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 32,
+          "animation": {
+            "durations": [
+              [250, 250],
+              [250, 250],
+              [250, 250],
+              [250, 250],
+              [250, 250],
+              [250, 250],
+              [250, 250],
+              [250, 250],
+              [250, 250],
+              [250, 250],
+              [250, 250],
+              [250, 250],
+              [250, 250],
+              [250, 250],
+              [250, 250],
+              [250, 250],
+              [250, 250],
+              [250, 250],
+              [250, 250],
+              [250, 250],
+              [250, 250],
+              [250, 250],
+              [250, 250],
+              [250, 250],
+              [250, 250],
+              [250, 250],
+              [250, 250],
+              [250, 250],
+              [250, 250],
+              [250, 250],
+              [250, 250],
+              [250, 250]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [1216, 1728],
+            [1248, 1728],
+            [1280, 1728],
+            [1312, 1728],
+            [1344, 1728],
+            [1376, 1728],
+            [1408, 1728],
+            [1440, 1728],
+            [1472, 1728],
+            [1504, 1728],
+            [1536, 1728],
+            [1568, 1728],
+            [1600, 1728],
+            [1632, 1728],
+            [1664, 1728],
+            [1696, 1728],
+            [1728, 1728],
+            [1760, 1728],
+            [1792, 1728],
+            [1824, 1728],
+            [1856, 1728],
+            [1888, 1728],
+            [1920, 1728],
+            [1952, 1728],
+            [1984, 1728],
+            [2016, 1728],
+            [0, 1760],
+            [32, 1760],
+            [64, 1760],
+            [96, 1760],
+            [128, 1760],
+            [160, 1760]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 21935,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 2, "y": 2, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [192, 1760],
+            [224, 1760],
+            [256, 1760],
+            [288, 1760]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 24875,
+      "groups": [
+        {
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[1152, 256]]
+        }
+      ]
+    },
+    {
+      "id": 24881,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[320, 1760]]
+        }
+      ]
+    },
+    {
+      "id": 24882,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 2, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [352, 1760],
+            [384, 1760]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 24885,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[416, 1760]]
+        }
+      ]
+    },
+    {
+      "id": 24886,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 1, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[448, 1760]]
+        }
+      ]
+    },
+    {
+      "id": 25736,
+      "groups": [
+        {
+          "width": 32,
+          "height": 32,
+          "patterns": { "x": 2, "y": 2, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [[480, 1760], [512, 1760], [544, 1760], null]
+        }
+      ]
+    }
+  ],
+  "outfits": [
+    {
+      "id": 34,
+      "groups": [
+        {
+          "kind": "idle",
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 4, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1216, 256],
+            [1280, 256],
+            [1344, 256],
+            [1408, 256]
+          ]
+        },
+        {
+          "kind": "moving",
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 4, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 8,
+          "animation": {
+            "durations": [
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [1472, 256],
+            [1536, 256],
+            [1600, 256],
+            [1664, 256],
+            [1728, 256],
+            [1792, 256],
+            [1856, 256],
+            [1920, 256],
+            [1984, 256],
+            [0, 320],
+            [64, 320],
+            [128, 320],
+            [192, 320],
+            [256, 320],
+            [320, 320],
+            [384, 320],
+            [448, 320],
+            [512, 320],
+            [576, 320],
+            [640, 320],
+            [704, 320],
+            [768, 320],
+            [832, 320],
+            [896, 320],
+            [960, 320],
+            [1024, 320],
+            [1088, 320],
+            [1152, 320],
+            [1216, 320],
+            [1280, 320],
+            [1344, 320],
+            [1408, 320]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "groups": [
+        {
+          "kind": "idle",
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 4, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 1,
+          "frames": [
+            [1472, 320],
+            [1536, 320],
+            [1600, 320],
+            [1664, 320]
+          ]
+        },
+        {
+          "kind": "moving",
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 4, "y": 1, "z": 1 },
+          "layers": 1,
+          "phases": 8,
+          "animation": {
+            "durations": [
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [1728, 320],
+            [1792, 320],
+            [1856, 320],
+            [1920, 320],
+            [1984, 320],
+            [0, 384],
+            [64, 384],
+            [128, 384],
+            [192, 384],
+            [256, 384],
+            [320, 384],
+            [384, 384],
+            [448, 384],
+            [512, 384],
+            [576, 384],
+            [640, 384],
+            [704, 384],
+            [768, 384],
+            [832, 384],
+            [896, 384],
+            [960, 384],
+            [1024, 384],
+            [1088, 384],
+            [1152, 384],
+            [1216, 384],
+            [1280, 384],
+            [1344, 384],
+            [1408, 384],
+            [1472, 384],
+            [1536, 384],
+            [1600, 384],
+            [1664, 384]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 128,
+      "displacement": { "x": 8, "y": 8 },
+      "groups": [
+        {
+          "kind": "idle",
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 4, "y": 3, "z": 2 },
+          "layers": 2,
+          "phases": 1,
+          "frames": [
+            [1728, 384],
+            [1792, 384],
+            [1856, 384],
+            [1920, 384],
+            [1984, 384],
+            [0, 448],
+            [64, 448],
+            [128, 448],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "kind": "moving",
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 4, "y": 3, "z": 2 },
+          "layers": 2,
+          "phases": 8,
+          "animation": {
+            "durations": [
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [192, 448],
+            [256, 448],
+            [320, 448],
+            [384, 448],
+            [448, 448],
+            [512, 448],
+            [576, 448],
+            [640, 448],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [704, 448],
+            [768, 448],
+            [832, 448],
+            [896, 448],
+            [960, 448],
+            [1024, 448],
+            [1088, 448],
+            [1152, 448],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [1216, 448],
+            [1280, 448],
+            [1344, 448],
+            [1408, 448],
+            [1472, 448],
+            [1536, 448],
+            [1600, 448],
+            [1664, 448],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [1728, 448],
+            [1792, 448],
+            [1856, 448],
+            [1920, 448],
+            [1984, 448],
+            [0, 512],
+            [64, 512],
+            [128, 512],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [192, 512],
+            [256, 512],
+            [320, 512],
+            [384, 512],
+            [448, 512],
+            [512, 512],
+            [576, 512],
+            [640, 512],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [704, 512],
+            [768, 512],
+            [832, 512],
+            [896, 512],
+            [960, 512],
+            [1024, 512],
+            [1088, 512],
+            [1152, 512],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [1216, 512],
+            [1280, 512],
+            [1344, 512],
+            [1408, 512],
+            [1472, 512],
+            [1536, 512],
+            [1600, 512],
+            [1664, 512],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [1728, 512],
+            [1792, 512],
+            [1856, 512],
+            [1920, 512],
+            [1984, 512],
+            [0, 576],
+            [64, 576],
+            [128, 576],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "id": 129,
+      "displacement": { "x": 8, "y": 8 },
+      "groups": [
+        {
+          "kind": "idle",
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 4, "y": 3, "z": 2 },
+          "layers": 2,
+          "phases": 1,
+          "frames": [
+            [192, 576],
+            [256, 576],
+            [320, 576],
+            [384, 576],
+            [448, 576],
+            [512, 576],
+            [576, 576],
+            [640, 576],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "kind": "moving",
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 4, "y": 3, "z": 2 },
+          "layers": 2,
+          "phases": 8,
+          "animation": {
+            "durations": [
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [704, 576],
+            [768, 576],
+            [832, 576],
+            [896, 576],
+            [960, 576],
+            [1024, 576],
+            [1088, 576],
+            [1152, 576],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [1216, 576],
+            [1280, 576],
+            [1344, 576],
+            [1408, 576],
+            [1472, 576],
+            [1536, 576],
+            [1600, 576],
+            [1664, 576],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [1728, 576],
+            [1792, 576],
+            [1856, 576],
+            [1920, 576],
+            [1984, 576],
+            [0, 640],
+            [64, 640],
+            [128, 640],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [192, 640],
+            [256, 640],
+            [320, 640],
+            [384, 640],
+            [448, 640],
+            [512, 640],
+            [576, 640],
+            [640, 640],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [704, 640],
+            [768, 640],
+            [832, 640],
+            [896, 640],
+            [960, 640],
+            [1024, 640],
+            [1088, 640],
+            [1152, 640],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [1216, 640],
+            [1280, 640],
+            [1344, 640],
+            [1408, 640],
+            [1472, 640],
+            [1536, 640],
+            [1600, 640],
+            [1664, 640],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [1728, 640],
+            [1792, 640],
+            [1856, 640],
+            [1920, 640],
+            [1984, 640],
+            [0, 704],
+            [64, 704],
+            [128, 704],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [192, 704],
+            [256, 704],
+            [320, 704],
+            [384, 704],
+            [448, 704],
+            [512, 704],
+            [576, 704],
+            [640, 704],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "id": 130,
+      "displacement": { "x": 8, "y": 8 },
+      "groups": [
+        {
+          "kind": "idle",
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 4, "y": 3, "z": 2 },
+          "layers": 2,
+          "phases": 1,
+          "frames": [
+            [704, 704],
+            [768, 704],
+            [832, 704],
+            [896, 704],
+            [960, 704],
+            [1024, 704],
+            [1088, 704],
+            [1152, 704],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "kind": "moving",
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 4, "y": 3, "z": 2 },
+          "layers": 2,
+          "phases": 8,
+          "animation": {
+            "durations": [
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [1216, 704],
+            [1280, 704],
+            [1344, 704],
+            [1408, 704],
+            [1472, 704],
+            [1536, 704],
+            [1600, 704],
+            [1664, 704],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [1728, 704],
+            [1792, 704],
+            [1856, 704],
+            [1920, 704],
+            [1984, 704],
+            [0, 768],
+            [64, 768],
+            [128, 768],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [192, 768],
+            [256, 768],
+            [320, 768],
+            [384, 768],
+            [448, 768],
+            [512, 768],
+            [576, 768],
+            [640, 768],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [704, 768],
+            [768, 768],
+            [832, 768],
+            [896, 768],
+            [960, 768],
+            [1024, 768],
+            [1088, 768],
+            [1152, 768],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [1216, 768],
+            [1280, 768],
+            [1344, 768],
+            [1408, 768],
+            [1472, 768],
+            [1536, 768],
+            [1600, 768],
+            [1664, 768],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [1728, 768],
+            [1792, 768],
+            [1856, 768],
+            [1920, 768],
+            [1984, 768],
+            [0, 832],
+            [64, 832],
+            [128, 832],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [192, 832],
+            [256, 832],
+            [320, 832],
+            [384, 832],
+            [448, 832],
+            [512, 832],
+            [576, 832],
+            [640, 832],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [704, 832],
+            [768, 832],
+            [832, 832],
+            [896, 832],
+            [960, 832],
+            [1024, 832],
+            [1088, 832],
+            [1152, 832],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "id": 131,
+      "displacement": { "x": 8, "y": 8 },
+      "groups": [
+        {
+          "kind": "idle",
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 4, "y": 3, "z": 2 },
+          "layers": 2,
+          "phases": 1,
+          "frames": [
+            [1216, 832],
+            [1280, 832],
+            [1344, 832],
+            [1408, 832],
+            [1472, 832],
+            [1536, 832],
+            [1600, 832],
+            [1664, 832],
+            [1728, 832],
+            null,
+            [1792, 832],
+            null,
+            [1856, 832],
+            [1920, 832],
+            [1984, 832],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "kind": "moving",
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 4, "y": 3, "z": 2 },
+          "layers": 2,
+          "phases": 8,
+          "animation": {
+            "durations": [
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [0, 896],
+            [64, 896],
+            [128, 896],
+            [192, 896],
+            [256, 896],
+            [320, 896],
+            [384, 896],
+            [448, 896],
+            [512, 896],
+            null,
+            [576, 896],
+            [640, 896],
+            [704, 896],
+            [768, 896],
+            [832, 896],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [896, 896],
+            [960, 896],
+            [1024, 896],
+            [1088, 896],
+            [1152, 896],
+            [1216, 896],
+            [1280, 896],
+            [1344, 896],
+            [1408, 896],
+            null,
+            [1472, 896],
+            [1536, 896],
+            [1600, 896],
+            [1664, 896],
+            [1984, 832],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [1728, 896],
+            [1792, 896],
+            [1856, 896],
+            [1920, 896],
+            [1984, 896],
+            [0, 960],
+            [64, 960],
+            [128, 960],
+            [192, 960],
+            null,
+            [256, 960],
+            [320, 960],
+            [384, 960],
+            [448, 960],
+            [512, 960],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [576, 960],
+            [640, 960],
+            [704, 960],
+            [768, 960],
+            [832, 960],
+            [896, 960],
+            [960, 960],
+            [1024, 960],
+            [1088, 960],
+            null,
+            [1152, 960],
+            [1216, 960],
+            [1280, 960],
+            [1344, 960],
+            [1984, 832],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [1408, 960],
+            [1472, 960],
+            [1536, 960],
+            [1600, 960],
+            [1664, 960],
+            [1728, 960],
+            [1792, 960],
+            [1856, 960],
+            [1920, 960],
+            null,
+            [1984, 960],
+            [320, 960],
+            [0, 1024],
+            [64, 1024],
+            [832, 896],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [128, 1024],
+            [192, 1024],
+            [256, 1024],
+            [320, 1024],
+            [384, 1024],
+            [448, 1024],
+            [512, 1024],
+            [576, 1024],
+            [1088, 960],
+            null,
+            [640, 1024],
+            [704, 1024],
+            [768, 1024],
+            [832, 1024],
+            [1984, 832],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [896, 1024],
+            [960, 1024],
+            [1024, 1024],
+            [1088, 1024],
+            [1152, 1024],
+            [1216, 1024],
+            [1280, 1024],
+            [1344, 1024],
+            [192, 960],
+            null,
+            [256, 960],
+            [320, 960],
+            [1408, 1024],
+            [1472, 1024],
+            [512, 960],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [1536, 1024],
+            [1600, 1024],
+            [1664, 1024],
+            [1728, 1024],
+            [1792, 1024],
+            [1856, 1024],
+            [1920, 1024],
+            [1984, 1024],
+            [1408, 896],
+            null,
+            [0, 1088],
+            [64, 1088],
+            [128, 1088],
+            [192, 1088],
+            [1984, 832],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "id": 136,
+      "displacement": { "x": 8, "y": 8 },
+      "groups": [
+        {
+          "kind": "idle",
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 4, "y": 3, "z": 2 },
+          "layers": 2,
+          "phases": 1,
+          "frames": [
+            [256, 1088],
+            [320, 1088],
+            [384, 1088],
+            [448, 1088],
+            [512, 1088],
+            [576, 1088],
+            [640, 1088],
+            [704, 1088],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [768, 1088],
+            [832, 1088],
+            [896, 1088],
+            [960, 1088],
+            [1024, 1088],
+            [1088, 1088],
+            [1152, 1088],
+            [1216, 1088],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "kind": "moving",
+          "width": 64,
+          "height": 64,
+          "patterns": { "x": 4, "y": 3, "z": 2 },
+          "layers": 2,
+          "phases": 8,
+          "animation": {
+            "durations": [
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300],
+              [300, 300]
+            ],
+            "loop": "infinite"
+          },
+          "frames": [
+            [1280, 1088],
+            [1344, 1088],
+            [1408, 1088],
+            [1472, 1088],
+            [1536, 1088],
+            [1600, 1088],
+            [1664, 1088],
+            [1728, 1088],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [1792, 1088],
+            [1856, 1088],
+            [896, 1088],
+            [960, 1088],
+            [1024, 1088],
+            [1088, 1088],
+            [1920, 1088],
+            [1984, 1088],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [0, 1152],
+            [64, 1152],
+            [128, 1152],
+            [192, 1152],
+            [256, 1152],
+            [320, 1152],
+            [384, 1152],
+            [448, 1152],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [512, 1152],
+            [576, 1152],
+            [640, 1152],
+            [704, 1152],
+            [768, 1152],
+            [832, 1152],
+            [896, 1152],
+            [960, 1152],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [1024, 1152],
+            [1088, 1152],
+            [1152, 1152],
+            [1216, 1152],
+            [1280, 1152],
+            [1344, 1152],
+            [1408, 1152],
+            [1472, 1152],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [1536, 1152],
+            [1600, 1152],
+            [896, 1088],
+            [960, 1088],
+            [1024, 1088],
+            [1088, 1088],
+            [1664, 1152],
+            [1728, 1152],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [1792, 1152],
+            [1856, 1152],
+            [1920, 1152],
+            [1984, 1152],
+            [0, 1216],
+            [64, 1216],
+            [128, 1216],
+            [192, 1216],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [512, 1152],
+            [576, 1152],
+            [256, 1216],
+            [320, 1216],
+            [384, 1216],
+            [448, 1216],
+            [896, 1152],
+            [960, 1152],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [512, 1216],
+            [576, 1216],
+            [640, 1216],
+            [704, 1216],
+            [768, 1216],
+            [832, 1216],
+            [896, 1216],
+            [960, 1216],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [1792, 1088],
+            [1856, 1088],
+            [896, 1088],
+            [960, 1088],
+            [1024, 1088],
+            [1088, 1088],
+            [1920, 1088],
+            [1984, 1088],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [1024, 1216],
+            [1088, 1216],
+            [1152, 1216],
+            [1216, 1216],
+            [1280, 1216],
+            [1344, 1216],
+            [1408, 1216],
+            [1472, 1216],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [512, 1152],
+            [576, 1152],
+            [640, 1152],
+            [704, 1152],
+            [768, 1152],
+            [832, 1152],
+            [896, 1152],
+            [960, 1152],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [1536, 1216],
+            [1600, 1216],
+            [1664, 1216],
+            [1728, 1216],
+            [1792, 1216],
+            [1856, 1216],
+            [1920, 1216],
+            [1984, 1216],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [1536, 1152],
+            [1600, 1152],
+            [896, 1088],
+            [960, 1088],
+            [1024, 1088],
+            [1088, 1088],
+            [1664, 1152],
+            [1728, 1152],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [0, 1280],
+            [64, 1280],
+            [128, 1280],
+            [192, 1280],
+            [256, 1280],
+            [320, 1280],
+            [384, 1280],
+            [448, 1280],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            [512, 1152],
+            [576, 1152],
+            [256, 1216],
+            [320, 1216],
+            [384, 1216],
+            [448, 1216],
+            [896, 1152],
+            [960, 1152],
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "effects": [],
+  "missiles": []
+}

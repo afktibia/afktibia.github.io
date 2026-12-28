@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 1024 1024" role="img" aria-label="AFKTibia">
+<defs><clipPath id="i-clip"><rect width="1024" height="1024" rx="228"/></clipPath><linearGradient id="i-gL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6d6"/><stop offset="0.4" stop-color="#f0c66e"/><stop offset="1" stop-color="#b7792a"/></linearGradient>
+<linearGradient id="i-gR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9b45a"/><stop offset="0.5" stop-color="#b47a2c"/><stop offset="1" stop-color="#6e4718"/></linearGradient>
+<linearGradient id="i-rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbe3a4"/><stop offset="0.5" stop-color="#c8913d"/><stop offset="1" stop-color="#6e4718"/></linearGradient>
+<linearGradient id="i-bar" gradientUnits="userSpaceOnUse" x1="0" y1="600" x2="0" y2="690"><stop offset="0" stop-color="#fff1c4"/><stop offset="0.5" stop-color="#e4b45c"/><stop offset="1" stop-color="#8a5a1c"/></linearGradient>
+<linearGradient id="i-ruby" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9a8a"/><stop offset="0.45" stop-color="#e0263a"/><stop offset="1" stop-color="#5a0614"/></linearGradient>
+<radialGradient id="i-bg" cx="0.5" cy="0.42" r="0.78"><stop offset="0" stop-color="#4a1a12"/><stop offset="0.55" stop-color="#1c0c09"/><stop offset="1" stop-color="#080605"/></radialGradient>
+<linearGradient id="i-shine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.12"/><stop offset="0.45" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="i-drop" x="-25%" y="-25%" width="150%" height="160%"><feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#000" flood-opacity="0.75"/></filter>
+<filter id="i-blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="40"/></filter><linearGradient id="i-gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff1c4"/><stop offset="0.45" stop-color="#e4b45c"/><stop offset="1" stop-color="#8a5a1c"/></linearGradient>
+<linearGradient id="i-goldS" gradientUnits="userSpaceOnUse" x1="0" y1="120" x2="0" y2="900"><stop offset="0" stop-color="#fff1c4"/><stop offset="0.5" stop-color="#e4b45c"/><stop offset="1" stop-color="#9a6420"/></linearGradient>
+<linearGradient id="i-goldD" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbe3a4"/><stop offset="0.5" stop-color="#c8913d"/><stop offset="1" stop-color="#6e4718"/></linearGradient>
+<linearGradient id="i-steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5d6470"/><stop offset="0.35" stop-color="#f1f4f8"/><stop offset="0.6" stop-color="#a9b1bd"/><stop offset="1" stop-color="#3a3f48"/></linearGradient>
+<linearGradient id="i-ruby" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9a8a"/><stop offset="0.45" stop-color="#e0263a"/><stop offset="1" stop-color="#5a0614"/></linearGradient>
+<radialGradient id="i-mana" cx="0.4" cy="0.35" r="0.65"><stop offset="0" stop-color="#e8f4ff"/><stop offset="0.4" stop-color="#5bb4ff"/><stop offset="1" stop-color="#123a8a"/></radialGradient>
+<linearGradient id="i-shine" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.14"/><stop offset="0.45" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="i-drop" x="-25%" y="-25%" width="150%" height="160%"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000" flood-opacity="0.7"/></filter>
+<filter id="i-blur" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="26"/></filter>
+<filter id="i-blurS" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="10"/></filter>
+<linearGradient id="i-amy" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd0c4"/><stop offset="0.4" stop-color="#e2303e"/><stop offset="1" stop-color="#4a0410"/></linearGradient>
+<linearGradient id="i-field" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9e1e2a"/><stop offset="1" stop-color="#3a050c"/></linearGradient>
+<radialGradient id="i-tbg" cx="0.5" cy="0.42" r="0.78"><stop offset="0" stop-color="#2e2440"/><stop offset="1" stop-color="#0e0b14"/></radialGradient></defs>
+<g clip-path="url(#i-clip)">
+<rect width="1024" height="1024" fill="url(#i-tbg)"/>
+<circle cx="512" cy="560" r="300" fill="#ff8a3a" opacity="0.22" filter="url(#i-blur)"/>
+<g filter="url(#i-drop)" transform="translate(512 512) scale(0.94) translate(-512 -540)">
+<g transform="translate(318 720) rotate(20) scale(1.25)">
+<path d="M-26 0 L-26 -364 L0 -454 L26 -364 L26 0 Z" fill="url(#i-steel)" stroke="#1a1c20" stroke-width="6" stroke-linejoin="round"/>
+<path d="M0 -10 L0 -414" stroke="#ffffff" stroke-opacity="0.55" stroke-width="5"/>
+<path d="M-120 -6 Q0 -40 120 -6 L120 22 Q0 0 -120 22 Z" fill="url(#i-gold)" stroke="#4a2f0e" stroke-width="6" stroke-linejoin="round"/>
+<circle cx="0" cy="6" r="16" fill="url(#i-ruby)" stroke="#4a2f0e" stroke-width="4"/>
+<rect x="-17" y="22" width="34" height="120" rx="8" fill="#4a2a17" stroke="#1a0f08" stroke-width="5"/>
+<path d="M-17 46 L17 38 M-17 76 L17 68 M-17 106 L17 98" stroke="#7a4a2a" stroke-width="6"/>
+<circle cx="0" cy="160" r="26" fill="url(#i-gold)" stroke="#4a2f0e" stroke-width="6"/>
+</g>
+<g transform="translate(706 720) rotate(-20) scale(1.25)">
+<path d="M-26 0 L-26 -364 L0 -454 L26 -364 L26 0 Z" fill="url(#i-steel)" stroke="#1a1c20" stroke-width="6" stroke-linejoin="round"/>
+<path d="M0 -10 L0 -414" stroke="#ffffff" stroke-opacity="0.55" stroke-width="5"/>
+<path d="M-120 -6 Q0 -40 120 -6 L120 22 Q0 0 -120 22 Z" fill="url(#i-gold)" stroke="#4a2f0e" stroke-width="6" stroke-linejoin="round"/>
+<circle cx="0" cy="6" r="16" fill="url(#i-ruby)" stroke="#4a2f0e" stroke-width="4"/>
+<rect x="-17" y="22" width="34" height="120" rx="8" fill="#4a2a17" stroke="#1a0f08" stroke-width="5"/>
+<path d="M-17 46 L17 38 M-17 76 L17 68 M-17 106 L17 98" stroke="#7a4a2a" stroke-width="6"/>
+<circle cx="0" cy="160" r="26" fill="url(#i-gold)" stroke="#4a2f0e" stroke-width="6"/>
+</g>
+<path d="M300 560 Q512 530 724 560 L732 616 Q512 586 292 616 Z" fill="url(#i-bar)" stroke="#2a1606" stroke-width="12" stroke-linejoin="round"/>
+<g transform="translate(512 572)"><polygon points="0,-48 40,-14 28,34 0,50 -28,34 -40,-14" fill="url(#i-ruby)" stroke="#2a1606" stroke-width="9" stroke-linejoin="round"/><path d="M-20 -20 L-4 -34" stroke="#fff" stroke-width="7" stroke-linecap="round"/></g>
+</g>
+<rect width="1024" height="1024" fill="url(#i-shine)"/>
+</g>
+
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="shr-stone-l" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#c4cbd4"/>
+      <stop offset="50%" stop-color="#767f8a"/>
+      <stop offset="100%" stop-color="#353b42"/>
+    </linearGradient>
+    <linearGradient id="shr-stone-d" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c8591"/>
+      <stop offset="100%" stop-color="#272c33"/>
+    </linearGradient>
+    <linearGradient id="shr-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff4bd"/>
+      <stop offset="48%" stop-color="#e3b13d"/>
+      <stop offset="100%" stop-color="#75490c"/>
+    </linearGradient>
+    <linearGradient id="shr-gem-l" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fae6ff"/>
+      <stop offset="40%" stop-color="#c478ff"/>
+      <stop offset="100%" stop-color="#6926bf"/>
+    </linearGradient>
+    <linearGradient id="shr-gem-r" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#99f0ff"/>
+      <stop offset="50%" stop-color="#3e8ee6"/>
+      <stop offset="100%" stop-color="#28146e"/>
+    </linearGradient>
+  </defs>
+  <!-- Restrained arcane glow behind crystal -->
+  <circle cx="32" cy="21" r="15" fill="#9f5afd" fill-opacity="0.22"/>
+  <!-- Flanking arcane rune sparks -->
+  <polygon points="10.5,18 13,13.5 15.5,18 13,22.5" fill="#9cf2ff" stroke="#121010" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="48.5,18 51,13.5 53.5,18 51,22.5" fill="#eabfff" stroke="#121010" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Tiered Shaper basalt stone altar base -->
+  <polygon points="8,56.5 12,48.5 52,48.5 56,56.5" fill="url(#shr-stone-l)" stroke="#121010" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="13" y1="51.2" x2="50" y2="51.2" stroke="#eef3f8" stroke-opacity="0.45" stroke-width="1.4"/>
+  <!-- Altar carved stone column -->
+  <polygon points="14,48.5 18,35.5 32,35.5 32,48.5" fill="url(#shr-stone-l)" stroke="#121010" stroke-width="2.3" stroke-linejoin="round"/>
+  <polygon points="32,35.5 46,35.5 50,48.5 32,48.5" fill="url(#shr-stone-d)" stroke="#121010" stroke-width="2.3" stroke-linejoin="round"/>
+  <!-- Glowing Shaper rune engraving on pedestal -->
+  <polygon points="32,39 36.8,44 32,49 27.2,44" fill="#7beeff" stroke="#121010" stroke-width="1.6"/>
+  <polygon points="32,41.3 34.4,44 32,46.7 29.6,44" fill="#ffffff" fill-opacity="0.7"/>
+  <!-- Sculpted golden cradle with flanking claws -->
+  <path d="M12 34 L17 28 L21 31 L43 31 L47 28 L52 34 L46.5 39 L17.5 39 Z" fill="url(#shr-gold)" stroke="#121010" stroke-width="2.2" stroke-linejoin="round"/>
+  <line x1="18" y1="33.5" x2="45" y2="33.5" stroke="#fff7d4" stroke-width="1.4" stroke-linecap="round"/>
+  <!-- Tall multi-faceted Astral Shaper Crystal -->
+  <polygon points="32,5 19,19.5 22.5,33.5 32,36 32,5" fill="url(#shr-gem-l)" stroke="#121010" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="32,5 45,19.5 41.5,33.5 32,36 32,5" fill="url(#shr-gem-r)" stroke="#121010" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Inner crystal facet bevel lines -->
+  <polygon points="32,9.5 23.5,19.5 26.5,30 32,24.5" fill="#ffffff" fill-opacity="0.48"/>
+  <polygon points="32,24.5 39.5,20 38,30.5 32,33.5" fill="#1b0d4d" fill-opacity="0.32"/>
+</svg>

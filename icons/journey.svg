@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="jrn-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff6c4"/>
+      <stop offset="48%" stop-color="#edb83b"/>
+      <stop offset="100%" stop-color="#7d4d0c"/>
+    </linearGradient>
+    <linearGradient id="jrn-base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#69452a"/>
+      <stop offset="100%" stop-color="#29170b"/>
+    </linearGradient>
+    <linearGradient id="jrn-em-l" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#b8ff9e"/>
+      <stop offset="45%" stop-color="#35d94b"/>
+      <stop offset="100%" stop-color="#117828"/>
+    </linearGradient>
+    <linearGradient id="jrn-em-r" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5ef26f"/>
+      <stop offset="55%" stop-color="#1aa638"/>
+      <stop offset="100%" stop-color="#0b4f1b"/>
+    </linearGradient>
+  </defs>
+  <!-- Restrained antique-brass guild compass ring & cardinal points behind the stone -->
+  <circle cx="32" cy="33" r="19" fill="none" stroke="#121010" stroke-width="6.2"/>
+  <circle cx="32" cy="33" r="19" fill="none" stroke="url(#jrn-gold)" stroke-width="2.8"/>
+  <g fill="url(#jrn-gold)" stroke="#121010" stroke-width="1.9" stroke-linejoin="round">
+    <polygon points="7,33 15,29.5 15,36.5"/>
+    <polygon points="57,33 49,29.5 49,36.5"/>
+    <polygon points="32,57.5 28.5,50 35.5,50"/>
+  </g>
+  <!-- Dark base plinth of the Adventurer's Stone (16277.png!) -->
+  <ellipse cx="32" cy="48.5" rx="14" ry="5.5" fill="url(#jrn-base)" stroke="#121010" stroke-width="2.4"/>
+  <!-- Jagged vivid emerald-green Adventurer's Stone crystal (16277.png silhouette!) -->
+  <polygon points="27,7 19,17 20,38 32,42 32,12" fill="url(#jrn-em-l)" stroke="#121010" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="27,7 34,12 43,19 44,37 32,42 32,12" fill="url(#jrn-em-r)" stroke="#121010" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Signature Adventurer's Stone diagonal bright crystal sheen -->
+  <polygon points="27,10.5 22,18 24,33 29.5,24 31,14" fill="#ffffff" fill-opacity="0.48"/>
+  <path d="M35 16 L40.5 21 L38.5 32" fill="none" stroke="#d4ffcf" stroke-opacity="0.72" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Ornate sculpted golden clasp cradling the crystal with central medallion (16277.png!) -->
+  <path d="M17 34 L21 31 L27 37 L37 37 L43 31 L47 34 L45 46 L38 51 L26 51 L19 46 Z" fill="url(#jrn-gold)" stroke="#121010" stroke-width="2.3" stroke-linejoin="round"/>
+  <path d="M20 35.5 L26 40.5 L38 40.5 L44 35.5" fill="none" stroke="#fff8d4" stroke-opacity="0.78" stroke-width="1.4" stroke-linecap="round"/>
+  <!-- Central round gold medallion boss -->
+  <circle cx="32" cy="45" r="5" fill="url(#jrn-gold)" stroke="#121010" stroke-width="2"/>
+  <circle cx="32" cy="45" r="2" fill="#7d4c0b"/>
+  <circle cx="31" cy="44" r="0.9" fill="#fff7cc"/>
+</svg>

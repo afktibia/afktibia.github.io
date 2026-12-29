@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="rew-stone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#aeb5bd"/>
+      <stop offset="55%" stop-color="#687078"/>
+      <stop offset="100%" stop-color="#2e3338"/>
+    </linearGradient>
+    <linearGradient id="rew-wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#784621"/>
+      <stop offset="100%" stop-color="#361c0b"/>
+    </linearGradient>
+    <linearGradient id="rew-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fff6c4"/>
+      <stop offset="45%" stop-color="#f0bc38"/>
+      <stop offset="100%" stop-color="#80500c"/>
+    </linearGradient>
+    <linearGradient id="rew-star" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#ffe87a"/>
+      <stop offset="100%" stop-color="#e39417"/>
+    </linearGradient>
+  </defs>
+  <!-- Carved rune stone Reward Shrine pedestal (19250.png!) -->
+  <polygon points="8,57 12,48 52,48 56,57" fill="url(#rew-stone)" stroke="#121010" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="13" y1="50.8" x2="50" y2="50.8" stroke="#e4ebf2" stroke-opacity="0.45" stroke-width="1.3"/>
+  <!-- Carved shrine runes along stone plinth -->
+  <path d="M18 53 L20 55 L22 53 M28 53 L30 55 L32 53 M38 53 L40 55 L42 53 M46 53 L48 55" fill="none" stroke="#24292e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Warm golden reward aura behind open lid -->
+  <circle cx="32" cy="21" r="14" fill="#ffcf4d" fill-opacity="0.22"/>
+  <!-- Open hinged gold-trimmed dark-oak lid -->
+  <path d="M13 30 L17 17 L47 17 L51 30 Z" fill="#45240e" stroke="#121010" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M16 17 L48 17" stroke="url(#rew-gold)" stroke-width="4" stroke-linecap="round"/>
+  <!-- Subtle Crystal Coin + Gold Coin glint peeking from inside -->
+  <circle cx="23" cy="28.5" r="4.5" fill="#49c8ff" stroke="#121010" stroke-width="1.8"/>
+  <circle cx="41" cy="28.5" r="4.5" fill="#ffda59" stroke="#121010" stroke-width="1.8"/>
+  <!-- Restrained radiant 4-point reward sunburst star rising cleanly -->
+  <polygon points="32,5 36,15 46,19 36,23 32,33 28,23 18,19 28,15" fill="url(#rew-star)" stroke="#121010" stroke-width="2.3" stroke-linejoin="round"/>
+  <circle cx="32" cy="19" r="3" fill="#ffffff"/>
+  <!-- Dark-oak Reward Chest body bound in heavy burnished gold (19250.png!) -->
+  <path d="M11 29.5 L53 29.5 L50.5 50.5 L13.5 50.5 Z" fill="url(#rew-wood)" stroke="#121010" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="13" y1="39.5" x2="51" y2="39.5" stroke="#241005" stroke-width="1.5"/>
+  <!-- Heavy burnished gold bands & rim -->
+  <rect x="10" y="28" width="44" height="5" rx="1.2" fill="url(#rew-gold)" stroke="#121010" stroke-width="2.1"/>
+  <rect x="13" y="46.5" width="38" height="4.5" rx="1" fill="url(#rew-gold)" stroke="#121010" stroke-width="2"/>
+  <rect x="16.5" y="32.5" width="5.5" height="14.5" fill="url(#rew-gold)" stroke="#121010" stroke-width="1.8"/>
+  <rect x="42" y="32.5" width="5.5" height="14.5" fill="url(#rew-gold)" stroke="#121010" stroke-width="1.8"/>
+  <!-- Central golden hasp clasp -->
+  <path d="M27.5 29 L36.5 29 L37 39 L32 43 L27 39 Z" fill="url(#rew-gold)" stroke="#121010" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="32" cy="35.5" r="2" fill="#4f2d06"/>
+</svg>
